@@ -102,7 +102,8 @@ Through this project, the following concepts are explored:
 
 ---
 
-**Author:** [Your Name]
+**Author:** NAVANEETHA KRISHNAN.S
+**NIT SILCHAR**
 
 **Domain:** Digital Design | RTL Design | Verilog HDL
 
